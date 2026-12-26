@@ -1,4 +1,4 @@
-## Hi, I'm Muhammad Ahmed
+## Hi, I'm Ahmed
 
 **CS Student @ Ilia State University** · Tbilisi, Georgia · Open to internships & entry-level roles
 
